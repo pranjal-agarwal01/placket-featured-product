@@ -2,7 +2,7 @@
 
 A responsive "Featured Product" section for a made-up shirtmaker, built with plain HTML, CSS and vanilla JavaScript. No frameworks, no libraries, no build step.
 
-**Live demo:** _add the deployed link here_
+**Live demo:** https://placket-featured-product.onrender.com
 
 ## Run it
 
